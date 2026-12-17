@@ -1,0 +1,13 @@
+digraph secure_uart {
+  rankdir=LR;
+  node [shape=box];
+
+  uart_rx -> frame_ctrl [label="rx_data, rx_valid"];
+  frame_ctrl -> uart_tx [label="tx_data, tx_start"];
+  frame_ctrl -> crc32 [label="frame bytes"];
+  crc32 -> frame_ctrl [label="crc_val"];
+  frame_ctrl -> present_core [label="key / block operation"];
+  present_core -> frame_ctrl [label="result, done"];
+  baud_gen -> uart_rx [label="tick16"];
+  baud_gen -> uart_tx [label="tick16"];
+}

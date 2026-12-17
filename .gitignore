@@ -1,0 +1,11 @@
+# Quartus-generated files
+fpga/db/
+fpga/incremental_db/
+fpga/output_files/
+fpga/*.qws
+
+# Questa-generated files
+tb/work/
+tb/transcript
+tb/transcript.*
+tb/*.wlf

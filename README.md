@@ -1,0 +1,24 @@
+# Secure UART Link
+
+An educational FPGA Secure UART Link using PRESENT-80 for 64-bit block encryption/decryption
+and CRC-32 for request/response integrity. The RTL top level is `slink_top`.
+
+## Repository Layout
+
+- `src/`: synthesizable SystemVerilog modules.
+- `tb/`: Questa testbenches, simulator scripts, and Python golden model.
+- `fpga/`: Quartus Prime project for Cyclone 10 GX.
+- `docs/`: protocol and project notes.
+- `librelane/`: retained layout directory; this FPGA design does not use LibreLane.
+
+## Verify
+
+Install Questa/ModelSim, make `vsim` available on `PATH`, and run this from `tb/`:
+
+```sh
+vsim -c -do run_all.do
+```
+
+If GNU Make is installed, `make test` from the repository root runs the same suite. Open
+`fpga/slink_top.qpf` in Quartus Prime to build the FPGA project. See
+[the protocol and verification notes](docs/README.md).
