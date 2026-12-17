@@ -25,4 +25,5 @@ Responses are 14 bytes: `5A | status | 8-byte payload | CRC-32`.
 
 `tb/` contains unit benches and a serial-level end-to-end bench. Run `make test` with Questa
 available on `PATH`; see [the test instructions](../tb/README.md). The Quartus project and FPGA
-target are documented in [fpga/](../fpga/README.md).
+target are documented in [fpga/](../fpga/README.md). Baseline results from 17 December 2026 are
+recorded in [fase0_hasil.md](fase0_hasil.md).
