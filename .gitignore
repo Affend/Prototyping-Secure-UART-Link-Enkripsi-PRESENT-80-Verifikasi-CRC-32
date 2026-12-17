@@ -8,6 +8,7 @@ fpga/*.qws
 fpga/qdb/
 fpga/tmp-clearbox/
 fpga/.qsys_edit/
+fpga/dni/
 
 # Questa-generated files
 tb/work/
