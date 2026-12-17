@@ -7,8 +7,10 @@ dan `fpga/` tidak berubah sampai commit `e2feab6`. Commit di antaranya hanya men
 `.gitignore`, README, dan menambah `tb/batch.do`.
 
 Ringkasan: keempat testbench lolos, dan kompilasi Quartus berhasil dengan timing 50 MHz terpenuhi.
-File pemrograman `.sof` belum dibuat karena pin belum di-assign. Perbandingan dengan tabel di
-`docs/PROGRESS.md` belum bisa dilakukan karena file itu belum ada di repo.
+Proyek ini hanya disimulasikan dan tidak diprogram ke board. Karena itu pin tidak di-assign dan
+Quartus tidak membuat `.sof`. Kondisi ini memang diharapkan dan tidak perlu diperbaiki.
+Perbandingan dengan tabel di `docs/PROGRESS.md` belum bisa dilakukan karena file itu belum ada
+di repo.
 
 ## Lingkungan
 
@@ -80,8 +82,8 @@ Sintesis juga mencatat bahwa 10 register kehilangan semua fanout dan dibuang. In
 
 | Warning | Arti | Tindakan |
 |---|---|---|
-| 25315, 15714, 12677 | Ketujuh pin belum punya lokasi, I/O standard, dan drive strength | Tunggu data board |
-| 25196, 25207 | Karena itu assembler tidak membuat `.sof` | Selesai setelah pin di-assign |
+| 25315, 15714, 12677 | Ketujuh pin belum punya lokasi, I/O standard, dan drive strength | Tidak perlu, tidak memakai board |
+| 25196, 25207 | Karena itu assembler tidak membuat `.sof` | Tidak perlu, `.sof` hanya untuk memprogram board |
 | 17951, 18655 | 12 kanal transceiver RX/TX tidak dipakai | Aman diabaikan |
 
 Kompilasi menulis `fpga/qdb/`, `fpga/tmp-clearbox/`, dan `fpga/dni/`. Ketiganya sudah ada di
@@ -91,7 +93,6 @@ Kompilasi menulis `fpga/qdb/`, `fpga/tmp-clearbox/`, dan `fpga/dni/`. Ketiganya 
 
 - Perbandingan dengan tabel di `docs/PROGRESS.md`. File itu, `CLAUDE.md`, dan
   `docs/referensi/ketentuan_tugas_besar.pdf` belum ada di repo.
-- File `.sof`. Pin assignment dan I/O standard ketujuh pin bergantung pada board yang dipakai di lab.
 
 ## Cara mengulang
 
