@@ -19,6 +19,8 @@ Install Questa/ModelSim, make `vsim` available on `PATH`, and run this from `tb/
 vsim -c -do run_all.do
 ```
 
-If GNU Make is installed, `make test` from the repository root runs the same suite. Open
+If GNU Make is installed, `make test` from the repository root runs the same suite in batch
+mode, exits non-zero unless all four benches report PASS, and keeps the log in
+`tb/transcript.make`. Open
 `fpga/slink_top.qpf` in Quartus Prime to build the FPGA project. See
 [the protocol and verification notes](docs/README.md).

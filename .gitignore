@@ -4,6 +4,11 @@ fpga/incremental_db/
 fpga/output_files/
 fpga/*.qws
 
+# Quartus Prime Pro-generated files
+fpga/qdb/
+fpga/tmp-clearbox/
+fpga/.qsys_edit/
+
 # Questa-generated files
 tb/work/
 tb/transcript
