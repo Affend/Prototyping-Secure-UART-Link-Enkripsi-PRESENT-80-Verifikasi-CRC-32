@@ -8,6 +8,7 @@ and CRC-32 for request/response integrity. The RTL top level is `slink_top`.
 - `src/`: synthesizable SystemVerilog modules.
 - `tb/`: Questa testbenches, simulator scripts, and Python golden model.
 - `fpga/`: Quartus Prime project for Cyclone 10 GX.
+- `fpga/desim/`: board wrapper and [DESim](fpga/desim/README.md) project for a live demo without a board.
 - `docs/`: protocol and project notes.
 - `librelane/`: LibreLane configuration and latest run, taking the same RTL to GDSII on SKY130.
   Results are analyzed in [docs/analisis_librelane.md](docs/analisis_librelane.md).

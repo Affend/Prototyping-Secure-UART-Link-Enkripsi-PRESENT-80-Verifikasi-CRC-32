@@ -15,3 +15,7 @@ tb/work/
 tb/transcript
 tb/transcript.*
 tb/*.wlf
+fpga/desim/sim/work/
+fpga/desim/sim/work_cek/
+fpga/desim/sim/transcript
+fpga/desim/sim/*.wlf
