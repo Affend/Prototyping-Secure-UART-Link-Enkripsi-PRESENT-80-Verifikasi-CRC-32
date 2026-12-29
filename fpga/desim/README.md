@@ -45,7 +45,10 @@ lewat dua kabel UART, sama seperti ke laptop sungguhan. Papan DE1-SoC sudah meny
 5. **Start Simulation**, tunggu `Connected to the simulator`. 7-segmen menampilkan `--  --`.
 
 Tombol di DESim berupa kotak centang. Tercentang berarti dilepas, jadi **menekan tombol = klik dua
-kali**: hilangkan centangnya, lalu centang lagi. Tombol **Reset Signals** milik DESim hanya
+kali**: hilangkan centangnya, lalu centang lagi. Frame terkirim saat centangnya dihilangkan.
+
+SW0 dan KEY0 sama-sama berlabel 0. SW0 ada di baris **Switches** dan memilih perintah, sedangkan KEY0
+ada di baris **Push Buttons** dan menghapus kunci. Tombol **Reset Signals** milik DESim hanya
 mengembalikan tampilan; untuk mereset rangkaian, tekan KEY0.
 
 | Kendali | Fungsi |
@@ -98,6 +101,12 @@ Tanpa DESim, dari folder `fpga/desim/sim`:
 vsim -c -do cek.do
 ```
 
+Di PowerShell, bila `vsim` belum ada di `PATH`:
+
+```powershell
+& "C:\altera_pro\26.3\questa_fse\win64\vsim.exe" -c -do cek.do
+```
+
 Hasil yang benar berakhir dengan `[PASS] tb_cek: SEMUA LANGKAH DEMO LOLOS`.
 
 ## Bila bermasalah
@@ -106,6 +115,8 @@ Hasil yang benar berakhir dengan `[PASS] tb_cek: SEMUA LANGKAH DEMO LOLOS`.
 |---|---|
 | `'vlog' is not recognized` atau `'vsim' is not recognized` | Questa tidak ada di `PATH`, lihat Persiapan langkah 3 |
 | Pesan lisensi saat Start Simulation | Masih ada Questa lain yang terbuka |
+| Status `E2` padahal ingin enkripsi | SW2..SW0 masih kosong. Atur saklar dulu, baru tekan KEY1 |
+| Isi balasan `000000` | Kunci belum dimuat atau terhapus KEY0 (LEDR0 padam). Muat kunci lagi |
 | Gagal memuat `.vpi` | `DESimulator` masih `modelsim`, atau folder DESim mengandung spasi |
 | `Server setup failed` | DESim lain masih terbuka |
 | Hasil lama masih muncul setelah RTL diubah | Tekan Stop Simulation, lalu Compile Testbench lagi |
@@ -115,7 +126,8 @@ waktu itu; dengan satuan 1 ps, batasnya 1000 kali lebih lambat.
 
 ## Status pengujian
 
-Langkah 1 sampai 8 dan reset sudah dijalankan di GUI dan backend DESim yang dikompilasi dari sumber
-aslinya, di Linux dengan Icarus Verilog sebagai pengganti Questa. Gambar di atas berasal dari sana.
-Semua langkah juga lolos di `tb_cek.sv`. Yang belum diuji: skrip `.bat`, `cek.do`, dan berkas `.vpi`
-DESim pada Questa di Windows.
+- **Windows, Questa Altera Starter 2025.3 (29 Desember 2026):** proyek terkompilasi dan tersambung ke
+  DESim, kunci termuat (`03  00`), dan enkripsi menampilkan `dA07A5`.
+- **Linux, Icarus Verilog sebagai pengganti Questa:** langkah 1 sampai 8 dan reset dijalankan di GUI
+  dan backend DESim yang dikompilasi dari sumber aslinya. Gambar di atas berasal dari sana. Semua
+  langkah juga lolos di `tb_cek.sv`.
