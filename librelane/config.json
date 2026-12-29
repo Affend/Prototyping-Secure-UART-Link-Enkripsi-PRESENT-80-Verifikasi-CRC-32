@@ -1,0 +1,56 @@
+{
+  "//": "Secure UART Link di SKY130. RTL sama persis dengan yang dipakai proyek Quartus di fpga/.",
+  "meta": { "version": 3 },
+  "DESIGN_NAME": "slink_top",
+  "VERILOG_FILES": [
+    "dir::../src/present_pkg.sv",
+    "dir::../src/present_keysched.sv",
+    "dir::../src/present_core.sv",
+    "dir::../src/crc32.sv",
+    "dir::../src/baud_gen.sv",
+    "dir::../src/uart_rx.sv",
+    "dir::../src/uart_tx.sv",
+    "dir::../src/frame_ctrl.sv",
+    "dir::../src/slink_top.sv"
+  ],
+
+  "//clock": "50 MHz, sama dengan fpga/slink_top.sdc",
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+
+  "//floorplan": "Ukuran die dihitung dari luas sel dengan utilisasi target 45 %",
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 45,
+  "IO_PIN_ORDER_CFG": "dir::pin_order.cfg",
+
+  "//cells": "Sel penunda ini lemah di sudut ss dan membuat slew melanggar bila dipakai sebagai buffer",
+  "EXTRA_EXCLUDED_CELLS": ["sky130_fd_sc_hd__clkdlybuf*"],
+
+  "//rc": "RC kabel SKY130 (kohm/um, pF/um) dari LibreLane 3.0.3 config/pdk_compat.py. Tanpa ini OpenROAD memakai 0,081 fF/um, padahal hasil ekstraksi rata-rata 0,173 fF/um",
+  "LAYERS_RC": {
+    "*tt*": {
+      "li1":  { "res": 7.176e-02, "cap": 1.499e-04 },
+      "met1": { "res": 8.929e-04, "cap": 1.72375e-04 },
+      "met2": { "res": 8.929e-04, "cap": 1.36233e-04 },
+      "met3": { "res": 1.567e-04, "cap": 2.14962e-04 },
+      "met4": { "res": 1.567e-04, "cap": 1.54087e-04 },
+      "met5": { "res": 1.781e-05, "cap": 1.54087e-04 }
+    },
+    "*ff*": {
+      "li1":  { "res": 0.050232,   "cap": 0.00010493 },
+      "met1": { "res": 0.00062503, "cap": 0.0001206625 },
+      "met2": { "res": 0.00062503, "cap": 9.53631e-05 },
+      "met3": { "res": 0.00010969, "cap": 0.0001504734 },
+      "met4": { "res": 0.00010969, "cap": 0.0001078609 },
+      "met5": { "res": 1.2467e-05, "cap": 0.0001078609 }
+    },
+    "*ss*": {
+      "li1":  { "res": 0.093288,   "cap": 0.00019487 },
+      "met1": { "res": 0.00116077, "cap": 0.0002240875 },
+      "met2": { "res": 0.00116077, "cap": 0.0001771029 },
+      "met3": { "res": 0.00020371, "cap": 0.0002794506 },
+      "met4": { "res": 0.00020371, "cap": 0.0002003131 },
+      "met5": { "res": 2.3153e-05, "cap": 0.0002003131 }
+    }
+  }
+}

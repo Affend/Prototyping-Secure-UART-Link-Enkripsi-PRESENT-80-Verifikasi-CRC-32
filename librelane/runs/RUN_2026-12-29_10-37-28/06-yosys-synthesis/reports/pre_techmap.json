@@ -1,0 +1,73 @@
+{
+   "creator": "Yosys 0.62 (git sha1 v0.62, g++ 15.3.0 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/user/Prototyping-Secure-UART-Link-Enkripsi-PRESENT-80-Verifikasi-CRC-32/librelane/runs/RUN_2026-12-29_10-37-28/tmp/a9ce7090f7384e6ca522310ff9f12999.lib ",
+   "modules": {
+      "\\slink_top": {
+         "num_wires":         2576,
+         "num_wire_bits":     3462,
+         "num_pub_wires":     44,
+         "num_pub_wire_bits": 757,
+         "num_ports":         7,
+         "num_port_bits":     7,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         3240,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 446,
+            "$_AND_": 131,
+            "$_DFF_P_": 22,
+            "$_MUX_": 1074,
+            "$_NAND_": 41,
+            "$_NOR_": 95,
+            "$_NOT_": 190,
+            "$_ORNOT_": 86,
+            "$_OR_": 318,
+            "$_SDFFE_PN0N_": 80,
+            "$_SDFFE_PN0P_": 391,
+            "$_SDFFE_PN1P_": 2,
+            "$_SDFFE_PP0P_": 4,
+            "$_SDFFE_PP1P_": 1,
+            "$_SDFF_PN1_": 35,
+            "$_SDFF_PP0_": 6,
+            "$_XNOR_": 133,
+            "$_XOR_": 185
+         }
+      }
+   },
+      "design": {
+         "num_wires":         2576,
+         "num_wire_bits":     3462,
+         "num_pub_wires":     44,
+         "num_pub_wire_bits": 757,
+         "num_ports":         7,
+         "num_port_bits":     7,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         3240,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 446,
+            "$_AND_": 131,
+            "$_DFF_P_": 22,
+            "$_MUX_": 1074,
+            "$_NAND_": 41,
+            "$_NOR_": 95,
+            "$_NOT_": 190,
+            "$_ORNOT_": 86,
+            "$_OR_": 318,
+            "$_SDFFE_PN0N_": 80,
+            "$_SDFFE_PN0P_": 391,
+            "$_SDFFE_PN1P_": 2,
+            "$_SDFFE_PP0P_": 4,
+            "$_SDFFE_PP1P_": 1,
+            "$_SDFF_PN1_": 35,
+            "$_SDFF_PP0_": 6,
+            "$_XNOR_": 133,
+            "$_XOR_": 185
+         }
+      }
+}
+

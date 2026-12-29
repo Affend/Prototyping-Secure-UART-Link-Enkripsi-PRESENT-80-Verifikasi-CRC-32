@@ -4,8 +4,18 @@ fpga/incremental_db/
 fpga/output_files/
 fpga/*.qws
 
+# Quartus Prime Pro-generated files
+fpga/qdb/
+fpga/tmp-clearbox/
+fpga/.qsys_edit/
+fpga/dni/
+
 # Questa-generated files
 tb/work/
 tb/transcript
 tb/transcript.*
 tb/*.wlf
+fpga/desim/sim/work/
+fpga/desim/sim/work_cek/
+fpga/desim/sim/transcript
+fpga/desim/sim/*.wlf

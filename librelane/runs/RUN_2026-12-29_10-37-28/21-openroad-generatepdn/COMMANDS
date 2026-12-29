@@ -1,0 +1,1 @@
+openroad -exit -no_splash -metrics /home/user/Prototyping-Secure-UART-Link-Enkripsi-PRESENT-80-Verifikasi-CRC-32/librelane/runs/RUN_2026-12-29_10-37-28/21-openroad-generatepdn/or_metrics_out.json /nix/store/r4mv7hbmydkxxlhzivlk0ghb0q6vbahk-librelane-3.0.3/lib/python3.13/site-packages/librelane/scripts/openroad/pdn.tcl
