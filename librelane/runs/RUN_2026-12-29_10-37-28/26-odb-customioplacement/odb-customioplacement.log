@@ -1,0 +1,23 @@
+[WARNING ORD-0039] .openroad ignored with -python
+Top-level design name: slink_top
+Block boundaries: 0 0 292235 302955
+Horizontal Tracks Origin: 340, Count: 445, Step: 680
+Vertical Tracks Origin: 230, Count: 635, Step: 460
+Placement details for the E side
+Virtual pin count:  0
+Actual pin count:  4
+Total pin count:  4
+Tracks count:  223
+Tracks per pin:  55
+Used tracks count:  166
+Unused track count:  57
+Starting track index:  28
+Placement details for the W side
+Virtual pin count:  0
+Actual pin count:  3
+Total pin count:  3
+Tracks count:  223
+Tracks per pin:  74
+Used tracks count:  149
+Unused track count:  74
+Starting track index:  37

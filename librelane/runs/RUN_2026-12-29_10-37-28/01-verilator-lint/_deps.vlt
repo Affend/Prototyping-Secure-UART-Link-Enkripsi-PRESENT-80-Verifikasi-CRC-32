@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/home/user/Prototyping-Secure-UART-Link-Enkripsi-PRESENT-80-Verifikasi-CRC-32/librelane/runs/RUN_2026-12-29_10-37-28/tmp/c3f70a4ddb0e4470b09a60aa56106f98.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/user/Prototyping-Secure-UART-Link-Enkripsi-PRESENT-80-Verifikasi-CRC-32/librelane/runs/RUN_2026-12-29_10-37-28/tmp/c3f70a4ddb0e4470b09a60aa56106f98.bb.v"

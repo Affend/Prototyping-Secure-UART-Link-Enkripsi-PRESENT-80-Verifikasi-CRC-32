@@ -1,0 +1,34 @@
+# Basis data antara dan hasil besar yang bisa dibuat ulang dengan menjalankan LibreLane
+runs/**/tmp/
+runs/**/*.odb
+runs/**/*.def
+runs/**/*.spef
+runs/**/*.sdf
+runs/**/*.mag
+runs/**/*.ext
+runs/**/*.guide
+runs/**/*.lib
+runs/**/*.abc
+runs/**/extra.json
+# Log STA mengulang isi checks.rpt, max.rpt, min.rpt, dan power.rpt di folder yang sama
+runs/**/sta.log
+runs/**/openroad-stamidpnr*.log
+# Laporan STA tengah alur; yang dipakai laporan akhir ada di *-openroad-stapostpnr
+runs/*/*-openroad-stamidpnr*/*.rpt
+# GDS, netlist, dan SPICE per langkah; versi akhirnya ada di final/
+runs/*/[0-9]*/**/*.gds
+runs/*/[0-9]*/**/*.v
+runs/*/[0-9]*/**/*.spice
+runs/*/[0-9]*/*.gds
+runs/*/[0-9]*/*.v
+runs/*/[0-9]*/*.spice
+runs/*/final/mag_gds/
+runs/*/final/klayout_gds/
+runs/*/final/json_h/
+runs/*/final/spice/
+# Rincian STA disimpan untuk 3 sudut saja: max_ss (setup terburuk), nom_tt (nominal), dan
+# max_ff (hold terburuk). Ringkasan kesembilan sudut ada di summary.rpt.
+runs/*/*-openroad-stapostpnr/min_*/
+runs/*/*-openroad-stapostpnr/nom_ss_*/
+runs/*/*-openroad-stapostpnr/nom_ff_*/
+runs/*/*-openroad-stapostpnr/max_tt_*/

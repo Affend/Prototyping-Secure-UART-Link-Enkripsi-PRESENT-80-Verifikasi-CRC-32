@@ -1,0 +1,112 @@
+Reading timing models for corner max_tt_025C_1v80…
+Reading timing library for the 'max_tt_025C_1v80' corner at '/tmp/claude-0/s/330037180782/scratchpad/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner min_ss_100C_1v60…
+Reading timing library for the 'min_ss_100C_1v60' corner at '/tmp/claude-0/s/330037180782/scratchpad/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/tmp/claude-0/s/330037180782/scratchpad/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+[WARNING STA-1140] /tmp/claude-0/s/330037180782/scratchpad/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing models for corner max_ff_n40C_1v95…
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/tmp/claude-0/s/330037180782/scratchpad/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/tmp/claude-0/s/330037180782/scratchpad/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+[WARNING STA-1140] /tmp/claude-0/s/330037180782/scratchpad/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading timing models for corner max_ss_100C_1v60…
+Reading timing library for the 'max_ss_100C_1v60' corner at '/tmp/claude-0/s/330037180782/scratchpad/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+[WARNING STA-1140] /tmp/claude-0/s/330037180782/scratchpad/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing models for corner min_tt_025C_1v80…
+Reading timing library for the 'min_tt_025C_1v80' corner at '/tmp/claude-0/s/330037180782/scratchpad/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+[WARNING STA-1140] /tmp/claude-0/s/330037180782/scratchpad/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/tmp/claude-0/s/330037180782/scratchpad/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+[WARNING STA-1140] /tmp/claude-0/s/330037180782/scratchpad/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing models for corner min_ff_n40C_1v95…
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/tmp/claude-0/s/330037180782/scratchpad/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+[WARNING STA-1140] /tmp/claude-0/s/330037180782/scratchpad/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading OpenROAD database at '/home/user/Prototyping-Secure-UART-Link-Enkripsi-PRESENT-80-Verifikasi-CRC-32/librelane/runs/RUN_2026-12-29_10-37-28/35-openroad-cts/slink_top.odb'…
+Reading design constraints file at '/nix/store/r4mv7hbmydkxxlhzivlk0ghb0q6vbahk-librelane-3.0.3/lib/python3.13/site-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 4
+[INFO] Setting input delay to: 4
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5%
++ repair_timing -verbose -setup -setup_margin 0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent 50
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
++ repair_timing -verbose -hold -setup_margin 0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.1000000000000000055511151231257827021181583404541015625 -max_buffer_percent 50
+[INFO RSZ-0046] Found 246 endpoints with hold violations.
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   | Endpoint
+--------------------------------------------------------------------------------------
+        0 |       0 |       0 |            0 |    +0.0% |   0.012 |   0.000 | _5528_/D
+       10 |       0 |       9 |            0 |    +0.2% |   0.025 |   0.000 | _5114_/D
+       20 |       0 |      19 |            0 |    +0.4% |   0.027 |   0.000 | _5145_/D
+       30 |       0 |      29 |            0 |    +0.7% |   0.032 |   0.000 | _5183_/D
+       40 |       0 |      41 |            0 |    +0.9% |   0.033 |   0.000 | _5158_/D
+       50 |       0 |      54 |            0 |    +1.2% |   0.033 |   0.000 | _5163_/D
+       60 |       0 |      70 |            0 |    +1.6% |   0.034 |   0.000 | _5128_/D
+       70 |       0 |      82 |            0 |    +1.9% |   0.035 |   0.000 | _5132_/D
+       80 |       0 |      95 |            0 |    +2.2% |   0.036 |   0.000 | _5174_/D
+       90 |       0 |     109 |            0 |    +2.5% |   0.040 |   0.000 | _5474_/D
+      100 |       0 |     121 |            0 |    +2.8% |   0.048 |   0.000 | _5335_/D
+      110 |       0 |     126 |            0 |    +2.9% |   0.056 |   0.000 | _5463_/D
+      120 |       0 |     137 |            0 |    +3.2% |   0.060 |   0.000 | _5208_/D
+      130 |       0 |     146 |            0 |    +3.4% |   0.067 |   0.000 | _5107_/D
+      140 |       0 |     157 |            0 |    +3.6% |   0.073 |   0.000 | _5296_/D
+      150 |       0 |     170 |            0 |    +3.9% |   0.078 |   0.000 | _5520_/D
+      160 |       0 |     181 |            0 |    +4.2% |   0.087 |   0.000 | _5535_/D
+      170 |       0 |     192 |            0 |    +4.4% |   0.089 |   0.000 | _5088_/D
+      180 |       0 |     202 |            0 |    +4.7% |   0.090 |   0.000 | _5084_/D
+      190 |       0 |     212 |            0 |    +4.9% |   0.091 |   0.000 | _5101_/D
+      200 |       0 |     221 |            0 |    +5.1% |   0.086 |   0.000 | _5473_/D
+      210 |       0 |     229 |            0 |    +5.3% |   0.086 |   0.000 | _5473_/D
+      220 |       0 |     238 |            0 |    +5.5% |   0.086 |   0.000 | _5473_/D
+      230 |       0 |     245 |            0 |    +5.7% |   0.086 |   0.000 | _5473_/D
+      240 |       0 |     256 |            0 |    +5.9% |   0.086 |   0.000 | _5473_/D
+      250 |       0 |     266 |            0 |    +6.1% |   0.098 |   0.000 | _5280_/D
+    final |       0 |     273 |            0 |    +6.3% |   0.100 |   0.000 | _5483_/D
+--------------------------------------------------------------------------------------
+[INFO RSZ-0032] Inserted 273 hold buffers.
++ detailed_placement -max_displacement  500 100 
+[INFO DPL-0005] Max displacement: +/- 1086 sites horizontally, +/- 36 rows vertically.
+Movements Summary
+---------------------------------------
+Total cells:                    4147
+Diamond Move Success:           4147 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+Placement Analysis
+---------------------------------
+total displacement       1918.4 u
+average displacement        0.4 u
+max displacement            9.5 u
+original HPWL          131163.1 u
+legalized HPWL         135614.9 u
+delta HPWL                    3 %
+
+[INFO DPL-0020] Mirrored 1661 instances
+[INFO DPL-0021] HPWL before          135614.9 u
+[INFO DPL-0022] HPWL after           132485.4 u
+[INFO DPL-0023] HPWL delta               -2.3 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 1092 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               206     773.24
+  Tap cell                               1102    1378.82
+  Clock buffer                            147    1878.05
+  Timing Repair Buffer                    936    6775.25
+  Inverter                                 50     187.68
+  Clock inverter                           11     135.13
+  Sequential cell                         541   11507.29
+  Multi-Input combinational cell         2462   24200.71
+  Total                                  5455   46836.17
+Writing OpenROAD database to '/home/user/Prototyping-Secure-UART-Link-Enkripsi-PRESENT-80-Verifikasi-CRC-32/librelane/runs/RUN_2026-12-29_10-37-28/37-openroad-resizertimingpostcts/slink_top.odb'…
+Writing netlist to '/home/user/Prototyping-Secure-UART-Link-Enkripsi-PRESENT-80-Verifikasi-CRC-32/librelane/runs/RUN_2026-12-29_10-37-28/37-openroad-resizertimingpostcts/slink_top.nl.v'…
+Writing powered netlist to '/home/user/Prototyping-Secure-UART-Link-Enkripsi-PRESENT-80-Verifikasi-CRC-32/librelane/runs/RUN_2026-12-29_10-37-28/37-openroad-resizertimingpostcts/slink_top.pnl.v'…
+Writing layout to '/home/user/Prototyping-Secure-UART-Link-Enkripsi-PRESENT-80-Verifikasi-CRC-32/librelane/runs/RUN_2026-12-29_10-37-28/37-openroad-resizertimingpostcts/slink_top.def'…
+Writing timing constraints to '/home/user/Prototyping-Secure-UART-Link-Enkripsi-PRESENT-80-Verifikasi-CRC-32/librelane/runs/RUN_2026-12-29_10-37-28/37-openroad-resizertimingpostcts/slink_top.sdc'…
